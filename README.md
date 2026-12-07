@@ -77,9 +77,7 @@ All ten tools are read only: they never write, delete or call anything but the a
 | `places_near` | Places within a radius of a place or a point |
 | `dataset_info` | Freshness, counts, and the values the `kind` and `role` filters accept |
 
-## Protocol
-
-The server speaks MCP 2026-07-28 and every earlier revision down to 2024-11-05, on stdio and on streamable HTTP. Clients that still start with `initialize` (Claude Code, Claude Desktop, Cursor and VS Code today) work as before; clients on 2026-07-28 get `server/discover`, stateless requests and cacheable tool lists from the same binary.
+**Protocol.** The server speaks MCP 2026-07-28 and every earlier revision down to 2024-11-05, on stdio and on streamable HTTP. Clients that still start with `initialize` (Claude Code, Claude Desktop, Cursor and VS Code today) work as before; clients on 2026-07-28 get `server/discover`, stateless requests and cacheable tool lists from the same binary.
 
 ## Documentation
 
@@ -92,6 +90,14 @@ The server speaks MCP 2026-07-28 and every earlier revision down to 2024-11-05, 
 ## Related projects
 
 The data belongs to [biblical-atlas](https://github.com/GeiserX/biblical-atlas), the atlas this server reads. It stays on the atlas site with its sources; this server only fetches and indexes it. Other MCP servers in the family: [telegram-archive-mcp](https://github.com/GeiserX/telegram-archive-mcp).
+
+## Support this project
+
+**Disclosure.** The referrals hub and [CashPilot](https://github.com/GeiserX/CashPilot) carry affiliate and referral links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+
+- Hosting discounts and the other offers are on the [referrals hub](https://geiserx.github.io/referrals/).
+- [CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
+- A star on [GitHub](https://github.com/GeiserX/biblical-atlas-mcp) helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
