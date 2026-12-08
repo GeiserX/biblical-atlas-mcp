@@ -77,9 +77,7 @@ All ten tools are read only: they never write, delete or call anything but the a
 | `places_near` | Places within a radius of a place or a point |
 | `dataset_info` | Freshness, counts, and the values the `kind` and `role` filters accept |
 
-## Protocol
-
-The server speaks MCP 2026-07-28 and every earlier revision down to 2024-11-05, on stdio and on streamable HTTP. Clients that still start with `initialize` (Claude Code, Claude Desktop, Cursor and VS Code today) work as before; clients on 2026-07-28 get `server/discover`, stateless requests and cacheable tool lists from the same binary.
+**Protocol.** The server speaks MCP 2026-07-28 and every earlier revision down to 2024-11-05, on stdio and on streamable HTTP. Clients that still start with `initialize` (Claude Code, Claude Desktop, Cursor and VS Code today) work as before; clients on 2026-07-28 get `server/discover`, stateless requests and cacheable tool lists from the same binary.
 
 ## Documentation
 
@@ -92,6 +90,16 @@ The server speaks MCP 2026-07-28 and every earlier revision down to 2024-11-05, 
 ## Related projects
 
 The data belongs to [biblical-atlas](https://github.com/GeiserX/biblical-atlas), the atlas this server reads. It stays on the atlas site with its sources; this server only fetches and indexes it. Other MCP servers in the family: [telegram-archive-mcp](https://github.com/GeiserX/telegram-archive-mcp).
+
+## Useful tools & discounts
+
+If you want to serve biblical-atlas-mcp over HTTP to agents on other machines, this pairs well with it:
+
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Docker-ready Linux VPS to run the container image over streamable HTTP; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
+
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
