@@ -2,6 +2,16 @@
 
 All notable changes to this project are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.3] - 2026-12-14
+
+### Security
+
+- Built with Go 1.27.5. Go 1.27.4 has four standard-library advisories that govulncheck reports as reachable here: GO-2026-7038 (`encoding/json` memory use on unused errors), GO-2026-7049 (an HTTPS proxy can see some HTTPS requests that a `net/http` client sends), GO-2026-7051 (CPU use in IDNA hostname processing) and GO-2026-7052 (CPU use in `ReverseProxy` trailer handling).
+
+### Changed
+
+- mcp-go 1.7.0, golang.org/x/text 0.44.0, and an Alpine 3.25 base image.
+
 ## [0.2.2] - 2026-11-11
 
 ### Security
